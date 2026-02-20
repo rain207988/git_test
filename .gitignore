@@ -1,0 +1,10 @@
+# Ignore Maven build output
+target/
+
+# Common IDE files
+.idea/
+*.iml
+
+# Java class files
+*.class
+
