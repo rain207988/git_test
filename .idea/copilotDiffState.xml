@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/java/pra/hashMap.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/pra/hashMap.java" />
+              <option name="originalContent" value="package pra;&#10;import java.util.*;&#10;public class HashMapExample {&#10;    public static void main(String[] args) {&#10;        Map&lt;Character, Integer&gt; map = new HashMap&lt;Character,Integer&gt;();&#10;//&#10;        String key1 = &quot;pratice&quot;;&#10;        //统计字符串中每个字符出现的次数&#10;        for (char c : key1.toCharArray()) {&#10;            map.put(c,map.getOrDefault(c,0)+1);&#10;        }&#10;        System.out.println(&quot;HashMap: &quot; + map);&#10;    }&#10;}&#10;" />
+              <option name="updatedContent" value="package pra;&#13;&#10;import java.util.*;&#13;&#10;public class HashMapExample {&#13;&#10;    public static void main(String[] args) {&#13;&#10;        Map&lt;Character, Integer&gt; map = new HashMap&lt;Character,Integer&gt;();&#13;&#10;//&#13;&#10;        String key1 = &quot;pratice&quot;;&#13;&#10;        //统计字符串中每个字符出现的次数&#13;&#10;        for (char c : key1.toCharArray()) {&#13;&#10;            map.put(c,map.getOrDefault(c,0)+1);&#13;&#10;        }&#13;&#10;        System.out.println(&quot;HashMap: &quot; + map);&#13;&#10;    }&#13;&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
